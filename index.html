@@ -1,1 +1,192 @@
-Dobrý den.
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planety Sluneční soustavy</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: 'Segoe UI', Arial, sans-serif;
+        background: radial-gradient(circle at top, #1b2735 0%, #090a0f 100%);
+        color: #eaeaea;
+        min-height: 100vh;
+        padding: 40px 20px;
+      }
+
+      header {
+        text-align: center;
+        max-width: 800px;
+        margin: 0 auto 40px;
+      }
+
+      h1 {
+        font-size: 2.5rem;
+        margin-bottom: 10px;
+        color: #ffd166;
+      }
+
+      header p {
+        color: #b8c1ec;
+        font-size: 1.1rem;
+        line-height: 1.6;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 20px;
+        max-width: 1100px;
+        margin: 0 auto;
+      }
+
+      .card {
+        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 14px;
+        padding: 22px;
+        transition: transform 0.2s, border-color 0.2s;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+        border-color: #ffd166;
+      }
+
+      .planet-header {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 12px;
+      }
+
+      .dot {
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        flex-shrink: 0;
+      }
+
+      .card h2 {
+        margin: 0;
+        font-size: 1.4rem;
+        color: #ffffff;
+      }
+
+      .type {
+        display: inline-block;
+        font-size: 0.8rem;
+        padding: 3px 10px;
+        border-radius: 999px;
+        background: rgba(255, 209, 102, 0.15);
+        color: #ffd166;
+        margin-bottom: 10px;
+      }
+
+      .card p {
+        margin: 8px 0;
+        color: #d4d8f0;
+        line-height: 1.5;
+        font-size: 0.95rem;
+      }
+
+      footer {
+        text-align: center;
+        margin-top: 50px;
+        color: #7f8c9f;
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Planety Sluneční soustavy</h1>
+      <p>
+        Sluneční soustava má osm planet, které obíhají kolem Slunce. Čtyři vnitřní jsou
+        kamenné, čtyři vnější tvoří plynní a ledoví obři.
+      </p>
+    </header>
+
+    <main class="grid">
+      <article class="card">
+        <div class="planet-header">
+          <div class="dot" style="background: #a5a5a5;"></div>
+          <h2>1. Merkur</h2>
+        </div>
+        <span class="type">Kamenná planeta</span>
+        <p>Nejmenší planeta a zároveň ta nejbližší Slunci. Nemá žádný měsíc a střídají se na ní extrémní vedra s hlubokým mrazem.</p>
+      </article>
+
+      <article class="card">
+        <div class="planet-header">
+          <div class="dot" style="background: #e3bb76;"></div>
+          <h2>2. Venuše</h2>
+        </div>
+        <span class="type">Kamenná planeta</span>
+        <p>Nejteplejší planeta Sluneční soustavy kvůli husté atmosféře a silnému skleníkovému efektu. Otáčí se v opačném směru než většina ostatních planet.</p>
+      </article>
+
+      <article class="card">
+        <div class="planet-header">
+          <div class="dot" style="background: linear-gradient(135deg, #2b82d9, #3fa34d);"></div>
+          <h2>3. Země</h2>
+        </div>
+        <span class="type">Kamenná planeta</span>
+        <p>Náš domov a jediná známá planeta s kapalnou vodou na povrchu a životem. Má jeden přirozený satelit – Měsíc.</p>
+      </article>
+
+      <article class="card">
+        <div class="planet-header">
+          <div class="dot" style="background: #c1440e;"></div>
+          <h2>4. Mars</h2>
+        </div>
+        <span class="type">Kamenná planeta</span>
+        <p>Zvaný „rudá planeta“ díky oxidu železitému na povrchu. Nachází se zde Olympus Mons, nejvyšší hora Sluneční soustavy.</p>
+      </article>
+
+      <article class="card">
+        <div class="planet-header">
+          <div class="dot" style="background: linear-gradient(180deg, #d8ca9d, #b88655, #d8ca9d);"></div>
+          <h2>5. Jupiter</h2>
+        </div>
+        <span class="type">Plynný obr</span>
+        <p>Největší planeta Sluneční soustavy – je těžší než všechny ostatní planety dohromady. Je známý svou Velkou rudou skvrnou, obří bouří.</p>
+      </article>
+
+      <article class="card">
+        <div class="planet-header">
+          <div class="dot" style="background: #ead6b8; box-shadow: 0 0 0 3px #1b2735, 0 0 0 6px #c5ab6e;"></div>
+          <h2>6. Saturn</h2>
+        </div>
+        <span class="type">Plynný obr</span>
+        <p>Proslulý svými nápadnými prstenci složenými z ledu a kamení. Má tak nízkou hustotu, že by teoreticky plaval na vodě.</p>
+      </article>
+
+      <article class="card">
+        <div class="planet-header">
+          <div class="dot" style="background: #7de3f4;"></div>
+          <h2>7. Uran</h2>
+        </div>
+        <span class="type">Ledový obr</span>
+        <p>Modrozelená planeta, která se kolem Slunce doslova „kutálí“ – její osa rotace je skloněná o téměř 98 stupňů.</p>
+      </article>
+
+      <article class="card">
+        <div class="planet-header">
+          <div class="dot" style="background: #3f54ba;"></div>
+          <h2>8. Neptun</h2>
+        </div>
+        <span class="type">Ledový obr</span>
+        <p>Nejvzdálenější planeta od Slunce. V jeho atmosféře vanou nejrychlejší větry ve Sluneční soustavě, dosahují přes 2 000 km/h.</p>
+      </article>
+    </main>
+
+    <footer>
+      Vytvořeno pro 1. hodinu informatiky • GitHub Pages
+    </footer>
+  </body>
+</html>
